@@ -1,10 +1,17 @@
 {
-  "rating365": 4.94,
-  "count365": 36,
-  "overallCount": 730,
-  "calculatedAt": "2026-12-07T04:08:13.193Z",
-  "lastUpdated": "2026-12-07T10:51:28.987Z",
+  "rating365": 4.95,
+  "count365": 37,
+  "overallCount": 731,
+  "calculatedAt": "2026-12-08T10:09:58.868Z",
+  "lastUpdated": "2026-12-08T12:41:52.797Z",
   "reviews": [
+    {
+      "name": "Community-Mitglied",
+      "title": "Super schnell lieferung und Top",
+      "comment": "Super schnell lieferung und Top!",
+      "rating": 5,
+      "submittedAt": "2026-12-08T10:09:28.192Z"
+    },
     {
       "name": "Community-Mitglied",
       "title": "Passt und schnell",
@@ -137,13 +144,6 @@
       "comment": "Danke für eine Super Schnelle Sendung und den tollen Support (trotz ungeschickter Frage).",
       "rating": 5,
       "submittedAt": "2026-07-22T10:14:08.003Z"
-    },
-    {
-      "name": "Community-Mitglied",
-      "title": "Die Batterie war die Richtige und der…",
-      "comment": "Die Batterie war die Richtige und der Versand ging sehr schnell. Vielen Dank.",
-      "rating": 5,
-      "submittedAt": "2025-06-06T12:58:22.686Z"
     }
   ]
 }
