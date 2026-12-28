@@ -1,10 +1,17 @@
 {
   "rating365": 4.95,
-  "count365": 39,
-  "overallCount": 733,
-  "calculatedAt": "2026-12-27T04:14:32.495Z",
-  "lastUpdated": "2026-12-27T08:02:24.851Z",
+  "count365": 40,
+  "overallCount": 734,
+  "calculatedAt": "2026-12-28T04:11:58.798Z",
+  "lastUpdated": "2026-12-28T09:10:46.496Z",
   "reviews": [
+    {
+      "name": "Community-Mitglied",
+      "title": "Batterie für iPhone se 2020",
+      "comment": "Batterie für iPhone se 2020, gut verpackt,  schnell geliefert, toolset dabei bestellt alles dabei, neue kleber passt super. Nur 1 kleiner Anmerkung Batterie Kabel ist etwas zu lange. Bis  macht das anschließen schwierig, musste der Flachkabel fallten um alles passend zu kriegen. Aber alles gelungen! Batterie wirkt gut. ",
+      "rating": 5,
+      "submittedAt": "2026-12-27T12:19:34.599Z"
+    },
     {
       "name": "Community-Mitglied",
       "title": "Super schnell lieferung und Top",
@@ -137,13 +144,6 @@
       "comment": "Schneller als erwaret",
       "rating": 5,
       "submittedAt": "2026-07-29T12:17:14.669Z"
-    },
-    {
-      "name": "Community-Mitglied",
-      "title": "Danke für eine Super Schnelle Sendung un…",
-      "comment": "Danke für eine Super Schnelle Sendung und den tollen Support (trotz ungeschickter Frage).",
-      "rating": 5,
-      "submittedAt": "2026-07-22T10:14:08.003Z"
     }
   ]
 }
